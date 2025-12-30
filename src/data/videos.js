@@ -87,7 +87,7 @@ export const movieCategories = {
 export const featuredMovie = {
   id: 1,
   title: "Harga Sebuah Penundaan",
-  type: "google-drive",
+  type: "film interaktif",
 
   description: `Andi adalah mahasiswa semester 8
 yang hidupnya berada di ambang kelulusan.
