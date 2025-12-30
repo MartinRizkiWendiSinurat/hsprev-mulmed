@@ -1,10 +1,10 @@
 // ======================
 // FILE ID GOOGLE DRIVE
 // ======================
-const MAIN_VIDEO_ID = "1cX-IH5ZnwaNOtn31tO3ZoNNcYMoDt5AD";
+const MAIN_VIDEO_ID = "1T-yaauqCki4BXBAJ3b0R5r9lSrAewlvh";
 
 // (OPSIONAL) Trailer – boleh sama dulu
-const TRAILER_VIDEO_ID = "1T-yaauqCki4BXBAJ3b0R5r9lSrAewlvh";
+const TRAILER_VIDEO_ID = MAIN_VIDEO_ID;
 
 // ======================
 // DATABASE VIDEO (PLAYER)
