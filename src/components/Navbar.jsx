@@ -41,7 +41,7 @@ function Navbar() {
     <nav className={`navbar ${scrolled ? "navbar-scrolled" : ""}`}>
       <div className="navbar-container">
         <div className="navbar-logo" onClick={() => navigate("/")}>
-          <h1>HARGA SEBUAH PENUNDAAN</h1>
+          <h1>FILM INTERAKTIF</h1>
         </div>
 
         <ul className="navbar-menu">
