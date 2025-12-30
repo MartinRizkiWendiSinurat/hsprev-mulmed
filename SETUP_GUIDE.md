@@ -1,3 +1,7 @@
+https://drive.google.com/file/d/1rGnyhvCY0aU21OeiQMIt0FnVr8saikVw/view?usp=sharing   1gb 
+
+https://drive.google.com/file/d/1cX-IH5ZnwaNOtn31tO3ZoNNcYMoDt5AD/view?usp=sharing
+
 # 🚀 PANDUAN SETUP LENGKAP
 
 ## 📋 Daftar Isi
